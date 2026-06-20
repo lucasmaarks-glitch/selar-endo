@@ -13,19 +13,16 @@ st.set_page_config(page_title="Selar Endo", page_icon="🦷", layout="wide")
 st.markdown("""
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Lusitana:wght@400;700&display=swap');
-
 /* Estilos Gerais */
 h1, h2, h3, h4, h5, h6, p, label, button, input, textarea, li, a, th, td { font-family: 'Lusitana', serif !important; }
 .stApp { background-color: #FFF5F7 !important; }
 [data-testid="stSidebar"] { background-color: #FCE8EC !important; border-right: 1px solid #E6D0D4; }
 h1, h2, h3 { color: #8C5C67 !important; font-weight: normal !important; }
 p, label { color: #8C5C67 !important; }
-
 /* Centralização Vertical Total da Barra Lateral */
 [data-testid="stSidebar"] > div:first-child {
     display: flex; flex-direction: column; justify-content: center; height: 100vh; padding-top: 0 !important;
 }
-
 /* Botões */
 button[kind="secondary"], button[kind="primary"], form button {
     background-color: transparent !important; border: 1.5px solid #8C5C67 !important;
@@ -34,9 +31,7 @@ button[kind="secondary"], button[kind="primary"], form button {
 button[kind="secondary"]:hover, button[kind="primary"]:hover, form button:hover {
     background-color: #8C5C67 !important; color: #FFF5F7 !important;
 }
-
 div[data-testid="stPopover"] span { display: none !important; }
-
 /* Inputs e Selects */
 div[data-baseweb="input"], div[data-baseweb="textarea"], div[data-baseweb="select"] {
     background-color: transparent !important; border: 1.5px solid #8C5C67 !important; border-radius: 12px !important; z-index: 10;
@@ -44,14 +39,11 @@ div[data-baseweb="input"], div[data-baseweb="textarea"], div[data-baseweb="selec
 div[data-baseweb="input"] > div, div[data-baseweb="textarea"] > div, div[data-baseweb="select"] > div {
     background-color: transparent !important; border: none !important;
 }
-
 /* Uploader de arquivo */
 div[data-testid="stFileUploader"] { background-color: transparent !important; border: 1.5px solid #8C5C67 !important; border-radius: 12px !important; padding: 10px; }
-
 /* Radio buttons */
 div[role="radiogroup"] label { color: #8C5C67 !important; }
 div[data-testid="stForm"] { position: relative; z-index: 10; }
-
 /* Configuração da Marca D'água Oculta */
 .watermark-overlay {
     position: fixed; bottom: -30px; right: -30px; width: 35vw; max-width: 500px; min-width: 300px; opacity: 0.50 !important; z-index: 0; pointer-events: none;
